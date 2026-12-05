@@ -35,7 +35,7 @@
       </ul>
     </td>
     <td align="center" valign="middle">
-      <img src="./personagem.jpg.jpg" alt="Personagem favorito" width="220" />
+      <img src="./assets/personagem.jpg.jpg" alt="Personagem favorito" width="220" />
     </td>
   </tr>
 </table>
