@@ -1,7 +1,9 @@
-<h1 align="center">Olá, eu sou o Arthur Lima Santos</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:3b82f6&height=200&section=header&text=Arthur%20Lima%20Santos&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Arthur Lima Santos" />
+</p>
 
 <p align="center">
-  <em>Estudante de Análise e Desenvolvimento de Sistemas • SENAI</em>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=700&lines=Estudante+de+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Desenvolvedor+C%23+e+Java;Modelagem+de+dados+com+MySQL" alt="Estudante de ADS | Desenvolvedor C# e Java | MySQL" />
 </p>
 
 <p align="center">
@@ -11,6 +13,10 @@
   <a href="mailto:arthurlimasantos2945@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ArthurSnk21&label=Visitas&color=1e3a8a&style=flat" alt="Contador de visitas" />
 </p>
 
 ---
@@ -54,8 +60,6 @@
   </picture>
 </p>
 
----
-
 <p align="center">
- 
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:3b82f6&height=120&section=footer" alt="" />
 </p>
