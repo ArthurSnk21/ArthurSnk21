@@ -54,9 +54,9 @@
 ---
 
 <p align="center">
-  Feito com ☕ e curiosidade
-</p>
 
+</p>
+## Contribuições
 
 <p align="center">
   <picture>
@@ -69,5 +69,4 @@
 ---
 
 <p align="center">
-  Feito com ☕ e curiosidade
 </p>
