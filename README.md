@@ -56,7 +56,7 @@
 <p align="center">
   Feito com ☕ e curiosidade
 </p>
-## 🐍 Minhas contribuições
+
 
 <p align="center">
   <picture>
