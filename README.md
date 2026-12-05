@@ -13,10 +13,9 @@
   <a href="mailto:arthurlimasantos2945@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ArthurSnk21&label=Visitas&color=1e3a8a&style=flat" alt="Contador de visitas" />
+  <a href="https://github.com/ArthurSnk21?tab=followers">
+    <img src="https://img.shields.io/github/followers/ArthurSnk21?style=for-the-badge&logo=github&logoColor=white&label=Seguidores&color=1e3a8a" alt="Seguidores no GitHub" />
+  </a>
 </p>
 
 ---
