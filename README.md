@@ -46,5 +46,9 @@
 
 ## 🐍 Minhas contribuições
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ArthurSnk21/ArthurSnk21/output/github-snake.svg" alt="Animação da cobrinha comendo as contribuições" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArthurSnk21/ArthurSnk21/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArthurSnk21/ArthurSnk21/output/github-snake.svg" />
+    <img alt="Animação da cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/ArthurSnk21/ArthurSnk21/output/github-snake.svg" />
+  </picture>
 </p>
