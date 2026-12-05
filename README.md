@@ -57,5 +57,5 @@
 ---
 
 <p align="center">
-  Feito com curiosidade
+ 
 </p>
