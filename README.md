@@ -29,7 +29,7 @@
       </ul>
     </td>
     <td align="center" valign="middle">
-      <img src="./assets/personagem.jpg" alt="Personagem favorito" width="220" />
+      <img src="./personagem.jpg.jpg" alt="Personagem favorito" width="220" />
     </td>
   </tr>
 </table>
@@ -44,29 +44,10 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-## 📊 Estatísticas do GitHub
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ArthurSnk21&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArthurSnk21&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
-</p>
-
----
-
-<p align="center">
-
-</p>
-## Contribuições
+## 🐍 Minhas contribuições
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArthurSnk21/ArthurSnk21/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArthurSnk21/ArthurSnk21/output/github-snake.svg" />
-    <img alt="Animação da cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/ArthurSnk21/ArthurSnk21/output/github-snake.svg" />
-  </picture>
-</p>
-
----
-
-<p align="center">
-</p>
+    <img alt="Animação da cobrinha comendo as contribuições"
