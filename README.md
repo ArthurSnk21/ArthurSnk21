@@ -1,16 +1,58 @@
-## Hi there 👋
+<h1 align="center">Olá, eu sou o Arthur Lima Santos 👋</h1>
 
-<!--
-**ArthurSnk21/ArthurSnk21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <em>Estudante de Análise e Desenvolvimento de Sistemas • SENAI</em>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://www.linkedin.com/in/arthur-lima-santos-752137401/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:arthurlimasantos2945@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Sobre mim
+
+<table>
+  <tr>
+    <td valign="middle">
+      <ul>
+        <li>🎓 Cursando <b>Análise e Desenvolvimento de Sistemas</b> no SENAI</li>
+        <li>💻 Nível <b>intermediário</b> em <b>C#</b> e <b>Java</b></li>
+        <li>🗄️ Modelagem e consultas com <b>MySQL Workbench</b></li>
+        <li>🔧 Versionamento com <b>Git</b> e <b>GitHub</b></li>
+        <li>🎯 Em busca de <b>oportunidades para crescer na área de desenvolvimento</b></li>
+      </ul>
+    </td>
+    <td align="center" valign="middle">
+      <img src="./assets/personagem.jpg" alt="Personagem favorito" width="220" />
+    </td>
+  </tr>
+</table>
+
+## 🛠️ Tecnologias
+
+<p>
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+## 📊 Estatísticas do GitHub
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ArthurSnk21&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArthurSnk21&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+</p>
+
+---
+
+<p align="center">
+  Feito com ☕ e curiosidade
+</p>
