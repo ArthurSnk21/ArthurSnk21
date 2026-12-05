@@ -65,3 +65,9 @@
     <img alt="Animação da cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/ArthurSnk21/ArthurSnk21/output/github-snake.svg" />
   </picture>
 </p>
+
+---
+
+<p align="center">
+  Feito com ☕ e curiosidade
+</p>
